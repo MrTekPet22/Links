@@ -6,8 +6,14 @@
     "target": "_blank"
   },
   {
+    "title": "Behance",
+    "url": "https://www.behance.net/mrtekpet22",
+    "icon": "fa-brands fa-behance",
+    "target": "_blank"
+  }
+  {
     "title": "Substack",
-    "url": "https://mrtekpet22.substack.com/",
+    "url": "https://huzun.substack.com/",
     "icon": "fa-brands fa-substack",
     "target": "_blank"
   },
